@@ -1,4 +1,4 @@
-import dasocks;
+`import dasocks;
 
 // Only required for bind() and Client test
 import std.socket : InternetAddress, TcpSocket;
@@ -69,4 +69,4 @@ void onDisconnect(AsyncTcpSocket socket) {
 		// If the socket isn't listening then it's a client
 		writeln("Socket[", socket.socketId, "] has disconnected.");
 	}
-}
+}`
