@@ -1,6 +1,6 @@
-`// An example usage of dasocks.
+`import dasocks;
+
 	// Only required for bind() and Client test
-	import dasocks;
 	import std.socket : InternetAddress, TcpSocket;
 	import std.stdio;
 
