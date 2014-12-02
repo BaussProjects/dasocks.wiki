@@ -1,4 +1,5 @@
 `// An example usage of dasocks.
+	// Only required for bind() and Client test
 	import dasocks;
 
 	// Only required for bind() and Client test
