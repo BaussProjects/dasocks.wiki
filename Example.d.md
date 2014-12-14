@@ -50,11 +50,8 @@
 	
 		// Gets the received packet from the client
 		ubyte[] buffer = client.endReceive();
-		string outStr;
-		foreach (b; buffer)
-			outStr ~= to!string(b) ~ ", ";
-		outStr.length -= 2;
-		writeln("[", outStr, "] from Socket[", client.socketId, "]");
+		
+		writeln("Received ", buffer, " from Socket[", client.socketId, "]");
 	
 		// Begins to receive a 10 byte packet from the client
 		client.beginReceive(10);
