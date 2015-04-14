@@ -1,4 +1,5 @@
-`import dasocks;
+```d
+import dasocks;
 
 	// Only required for bind() and Client test
 	import std.socket : InternetAddress, TcpSocket;
